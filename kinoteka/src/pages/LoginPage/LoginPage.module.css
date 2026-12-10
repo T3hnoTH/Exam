@@ -1,0 +1,82 @@
+.box {
+  max-width: 420px;
+  margin: 16px auto;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.heading {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+.hint {
+  margin: 0 0 20px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background-color: #f3f4f6;
+  font-size: 14px;
+  color: #374151;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.field input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+}
+
+.err {
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.serverErr {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background-color: #fef2f2;
+  color: #b91c1c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.submitBtn {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background-color: #4338ca;
+}
+
+.submitBtn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
