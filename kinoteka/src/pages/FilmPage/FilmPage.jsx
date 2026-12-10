@@ -105,9 +105,6 @@ export default function FilmPage() {
         <WatchButton film={film} />
         <RatingStars filmId={film.id} />
       </div>
-      <div style={{ marginBottom: '18px' }}>
-            <WatchButton film={film} />
-      </div>
 
       <div className={styles.content}>
         <img
