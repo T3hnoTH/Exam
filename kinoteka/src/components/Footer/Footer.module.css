@@ -1,0 +1,14 @@
+.footer {
+  background-color: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 40px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  text-align: center;
+}
