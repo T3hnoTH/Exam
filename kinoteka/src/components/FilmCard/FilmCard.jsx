@@ -1,0 +1,29 @@
+import { Link } from 'react-router'
+import styles from './FilmCard.module.css'
+
+export default function FilmCard({ film }) {
+  return (
+    <article className={styles.card}>
+      <Link to={`/film/${film.id}`} className={styles.posterLink}>
+        <img
+          src={film.image}
+          alt={film.title}
+          className={styles.poster}
+          loading="lazy"
+        />
+      </Link>
+
+      <div className={styles.body}>
+        <div className={styles.score}>🍅 {film.rt_score}%</div>
+        <h2 className={styles.title}>
+          <Link to={`/film/${film.id}`} className={styles.titleLink}>
+            {film.title}
+          </Link>
+        </h2>
+        <p className={styles.meta}>
+          {film.release_date} · {film.director}
+        </p>
+      </div>
+    </article>
+  )
+}
