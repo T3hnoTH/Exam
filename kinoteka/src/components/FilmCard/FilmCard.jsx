@@ -1,8 +1,12 @@
 import { Link } from 'react-router'
+import { useRatings } from '../../context/useRatings'
 import WatchButton from '../WatchButton/WatchButton'
 import styles from './FilmCard.module.css'
 
 export default function FilmCard({ film }) {
+  const { getRating } = useRatings()
+  const myRating = getRating(film.id)
+
   return (
     <article className={styles.card}>
       <Link to={`/film/${film.id}`} className={styles.posterLink}>
@@ -15,7 +19,10 @@ export default function FilmCard({ film }) {
       </Link>
 
       <div className={styles.body}>
-        <div className={styles.score}>🍅 {film.rt_score}%</div>
+        <div className={styles.score}>
+          🍅 {film.rt_score}%
+          {myRating > 0 && ` · ⭐ ${myRating}/5`}
+        </div>
         <h2 className={styles.title}>
           <Link to={`/film/${film.id}`} className={styles.titleLink}>
             {film.title}
