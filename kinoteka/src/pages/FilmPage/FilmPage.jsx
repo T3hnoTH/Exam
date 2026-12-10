@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { getFilmUrl } from '../../api/endpoints'
+import WatchButton from '../../components/WatchButton/WatchButton'
 import styles from './FilmPage.module.css'
 
 function formatRuntime(minutesStr) {
@@ -99,6 +100,9 @@ export default function FilmPage() {
           className={styles.banner}
         />
       )}
+      <div style={{ marginBottom: '18px' }}>
+            <WatchButton film={film} />
+      </div>
 
       <div className={styles.content}>
         <img
